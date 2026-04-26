@@ -1,0 +1,77 @@
+
+
+Date: 25/4/2026
+Time: 14:1
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777105858.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:1
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777105878.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:1
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777105898.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:2
+
+
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777105918.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:2
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777105938.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:2
+
+
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777105958.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:3
+
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777105978.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:3
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777105998.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:3
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777106018.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:4
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777106038.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:4
+Phone Number: +91 7019217475
+Message: ⚠️ Person detected!Image saved at:alerts/person_1777106058.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:21
+Phone Number: +917019217475
+Message: ⚠️ Person detected!Image saved at:D:\MAJOR PROJECT\Detected images\person_1777107080.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:21
+Phone Number: +917019217475
+Message: ⚠️ Person detected!Image saved at:D:\MAJOR PROJECT\Detected images\person_1777107100.jpg
+--------------------
+Date: 25/4/2026
+Time: 14:22
+Phone Number: +917019217475
+Message: ⚠️ Person detected!Image saved at:D:\MAJOR PROJECT\Detected images\person_1777107120.jpg
+--------------------
